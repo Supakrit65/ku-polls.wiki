@@ -51,7 +51,7 @@ Iteration | Milestone
 * GitHub as source code repository, issue tracking, and automatic testing.
 * GitHub Wiki for project documents.
 * GitHub Project for backlog, tasks, and work management.
-* Pydev IDE (Eclipse) for coding.
+* Pycharm IDE for coding.
 * Add your own technology & tools. You should update this during the project if you add/change your tools.
 
 ## Open Issues
