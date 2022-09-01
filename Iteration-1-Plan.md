@@ -10,7 +10,7 @@ Poll questions and choices are saved to a database.
 Poll questions are created using the admin interface (no custom interface yet).
 
 ##Tasks
-All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
+All tasks should be recorded on [Project Board for Iteration 1](https://github.com/users/Supakrit65/projects/4/views/1?layout=board).
 
 Create a task board on Github for this iteration, and enter tasks.
 Create a polls application with Question and Choice model classes (Tutorial part 2).
