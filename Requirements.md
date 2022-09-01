@@ -1,0 +1,7 @@
+- An authorized person can create poll or survey questions with multiple choices.
+- The poll questions have specified start and stop dates.
+- Users can submit a response during the polling period.
+- Users can change the poll response during the polling period.
+- No responses or changes to responses are allowed after a poll's end date.
+- Poll questions are not visible before a poll's starting date.
+- Anyone can view the results of a poll question at any time after the starting date.
