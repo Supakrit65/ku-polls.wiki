@@ -40,6 +40,11 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 8. All code committed to Github on iteration1 branch and merged into master.
 
 ## Retrospective Summary
-Review your work and what you learned about applying a process and/or technology.
-
-Summarize what you learned here. This is a reminder to yourself and aids other students.
+### What went well?
+All functionality and requirement are successfully implemented on time.
+### What needs improvement?
+The webpage interface is too simple and unattractive and has little detail. The functionalities are limited causing 
+limited user experience.
+### What changes can we make next time?
+Do some work every day.  
+Be more committed to the work.
