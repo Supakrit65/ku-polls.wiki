@@ -46,5 +46,4 @@ All functionality and requirement are successfully implemented on time.
 The webpage interface is too simple and unattractive and has little detail. The functionalities are limited causing 
 limited user experience.
 ### What changes can we make next time?
-Do some work every day.  
-Be more committed to the work.
+Do some work every day. Be more committed to the work. More revision is needed.
