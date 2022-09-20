@@ -17,4 +17,8 @@ Add user authentication and allow each user only 1 vote per poll. User authentic
 5. All code committed to Github on iteration3 branch and merged into master.
 
 ## Retrospective
-To be added
+### What went well?
+
+### What needs improvement?
+
+### What changes can we make next time?
