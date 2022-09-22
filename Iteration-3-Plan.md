@@ -18,7 +18,11 @@ Add user authentication and allow each user only 1 vote per poll. User authentic
 
 ## Retrospective
 ### What went well?
+Iteration3 was successfully implemented meeting all the requirements and merged to the main.  
+Right now, users are required to authenticate before they can take a vote.  
+Testing is also successfully implemented covering the new add model.
 
 ### What needs improvement?
-
+Maybe I should start sooner, so I might have more time to improve UI.
 ### What changes can we make next time?
+Start a bit sooner.
